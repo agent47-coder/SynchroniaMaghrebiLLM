@@ -1,4 +1,0 @@
-[
-  {"state":{"available":0}, "expect":{"decision":"WAIT"}},
-  {"state":{"available":100000000000000000}, "expect":{"decision":"SPEND"}}
-]

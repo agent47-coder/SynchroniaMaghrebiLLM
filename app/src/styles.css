@@ -1,6 +1,0 @@
-:root { --bg:#0b0f0c; --fg:#e6ffe6; --acc:#00ff88; }
-html,body,#root{height:100%;}
-body{margin:0;background:linear-gradient(180deg,#000,#001a12);color:var(--fg);font-family:Inter,system-ui}
-.card{background:#00160f;border:1px solid #003d2a;border-radius:16px;padding:16px;box-shadow:0 0 24px #001e14}
-.btn{background:var(--acc);color:#00160f;border:none;padding:10px 16px;border-radius:12px;font-weight:700;cursor:pointer}
-.label{color:#a0ffcf}

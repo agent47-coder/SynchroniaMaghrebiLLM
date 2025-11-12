@@ -1,49 +1,59 @@
-# Ana — Agentic Spending Guard
+# 💚 Synchronia Maghrebi LLM Demonstration
 
-**Vault on-chain à limite/jour** + **agent prudent** qui **prépare** la transaction (jamais de signature serveur).
-Archi minimale : Hardhat (contrats), FastAPI (API `/state` `/advice`), Agent (règles/eval), Front React (wagmi).
+> *"We don’t work with AI — we evolve through it."*
 
-## Démarrage local (3 terminaux)
-1. **Node local + déploiement**
-```bash
-cd contracts
-npx hardhat node
-# nouveau terminal
-cd contracts
-npx hardhat run scripts/deploy.js --network localhost
-```
+---
 
-2. **API FastAPI**
-```bash
-cd api
-python -m venv .venv && .venv\Scripts\activate  # Windows
-pip install -r requirements.txt
-copy .env.example .env
-# mets VAULT_ADDRESS=... (issu du déploiement)
-uvicorn main:app --reload --port 8765
-```
+### 🌍 About
+This repository presents a **proof-of-concept for a Maghrebi cultural language model (LLM)**  
+developed by **Synchronia Labs**, designed to capture linguistic, emotional,  
+and social resonance across **North African dialects** (Algerian, Moroccan, Tunisian, Kabyle…).
 
-3. **Front**
-```bash
-cd app
-npm i
-npm run dev
-# http://127.0.0.1:5173
-```
+The goal is to **bridge AI cognition and cultural identity**,  
+proving that language understanding is not universal — it is *situated*.
 
-4. **Agent (optionnel)**
-```bash
-cd agent
-python -m venv .venv && .venv\Scripts\activate
-pip install -r requirements.txt
-python ana_agent.py
-```
+---
 
-## Sécurité (règles)
-- Jamais de signature côté serveur. L'utilisateur signe via son wallet.
-- Respecter `dailyLimit` on-chain. Par défaut, prudence : 50% de `available` max.
-- `.env` séparés, pas de clés privées dans le repo.
-- Simulation avant envoi (Tenderly/Foundry) — optionnel.
+### ⚙️ Structure
 
-## Licence
-MIT
+| Folder | Description |
+|--------|-------------|
+| `app/` | Voice synthesis placeholder (demo-safe, no private model code) |
+| `assets/` | Contains example audio samples |
+| `data/` | Example text corpus for tokenization |
+| `notebooks/` | Simple demo for phonetic analysis or text pipeline |
+| `LICENSE` | Cultural Collaboration License |
+| `README.md` | Project documentation (this file) |
+
+---
+
+### 🧠 Vision
+The **Maghrebi LLM** is part of a broader initiative to ensure  
+that AI systems can understand **dialects, emotions, and idioms** specific to the Maghreb.  
+
+It builds upon Synchronia Labs’ ongoing research in:
+- Local voice embeddings  
+- Cross-dialect phoneme clustering  
+- Cultural context modeling (RAG-based cognition)
+
+---
+
+### 🧩 Roadmap
+- ✅ Phase 1 — Voice placeholders & corpus setup  
+- 🔄 Phase 2 — Tokenization & dialect dataset alignment *(under review)*  
+- 🧠 Phase 3 — Embedding evaluation & fine-tuning *(pending partnership validation)*  
+- 🚀 Phase 4 — Private Synchronia inference node  
+
+---
+
+### 🧭 Statement
+This repository is a **demonstration of Synchronia Labs’ applied research capacity**  
+on cultural language modeling and Maghrebi cognition in AI.  
+
+The work presented here is an **independent prototype** submitted for evaluation  
+as part of the selection process for the *Invisible Expert Network*.  
+Further phases will depend on the outcome of this collaboration assessment.
+
+---
+
+© 2025 Synchronia-Labs.ai | Cognitive Architect: **Nabil Aknine**
